@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const ENTRY =
-  "Somewhere out there, a dog you've never met already thinks you're its favorite person, and honestly, the dog has excellent taste.";
+  "Somewhere out there, a dog you've never met already thinks you're its favorite person, and the dog has excellent taste.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
